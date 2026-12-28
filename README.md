@@ -2,6 +2,9 @@
 
 A retro medicine cabinet for your dashboard. It counts down your household's medicines and tells you when it's time to go to the pharmacy.
 
+> [!CAUTION]
+> This is a project in active development and may not be stable; use at your own risk and back up often!
+
 ![Medicine Box with example medicines](screenshot.png)
 
 ## What it does
